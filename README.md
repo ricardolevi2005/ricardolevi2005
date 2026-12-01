@@ -6,7 +6,7 @@
 
 <br/>
 
-Uno décadas de engenharia no setor elétrico — gestão de **perdas técnicas e comerciais**, perícia técnica e implantação de sistemas corporativos (**SAP CCS/CRM**) — ao desenvolvimento de aplicações modernas com **TypeScript, Next.js, React Native e IA generativa**. Visão sistêmica para transformar processos complexos em software direto ao ponto.
+Combino décadas de engenharia no setor elétrico — gestão de **perdas técnicas e comerciais**, perícia técnica e implantação de sistemas corporativos (**SAP CCS/CRM**) — com o desenvolvimento de aplicações modernas em **TypeScript, Next.js, React Native e IA generativa**. Visão sistêmica para transformar processos complexos em software direto ao ponto.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg">
