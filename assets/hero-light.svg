@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220" role="img" aria-label="Ricardo Levi — Engenharia e Tecnologias Digitais">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1effb"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="799" height="219" rx="12" fill="url(#bg)" stroke="#d8dee4"/>
+  <g stroke="#7c3aed" stroke-opacity="0.07" stroke-width="1">
+    <line x1="510" y1="1" x2="510" y2="219"/>
+    <line x1="590" y1="1" x2="590" y2="219"/>
+    <line x1="670" y1="1" x2="670" y2="219"/>
+    <line x1="750" y1="1" x2="750" y2="219"/>
+    <line x1="470" y1="52" x2="799" y2="52"/>
+    <line x1="470" y1="110" x2="799" y2="110"/>
+    <line x1="470" y1="168" x2="799" y2="168"/>
+  </g>
+  <path d="M550 168 L590 168 L620 110 L690 110 L720 52 L775 52" fill="none" stroke="url(#accent)" stroke-width="2" stroke-opacity="0.5"/>
+  <circle cx="590" cy="168" r="4" fill="#7c3aed"/>
+  <circle cx="690" cy="110" r="4" fill="#8b5cf6"/>
+  <circle cx="720" cy="52" r="4" fill="#16a34a"/>
+
+  <rect x="36" y="32" width="268" height="26" rx="13" fill="#7c3aed" fill-opacity="0.09" stroke="#7c3aed" stroke-opacity="0.28"/>
+  <circle cx="51" cy="45" r="3.5" fill="#16a34a"/>
+  <text x="63" y="49" fill="#6d28d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8">ENGENHARIA &amp; TECNOLOGIAS DIGITAIS</text>
+
+  <text x="36" y="100" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5">Ricardo Levi</text>
+  <text x="36" y="130" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Engenheiro Eletricista · Analista de Sistemas · Inteligência de Perdas</text>
+
+  <rect x="36" y="156" width="48" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="36" y="184" fill="#64748b" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">37+ anos em Utilities &amp; Sistemas  ·  SAP CCS/CRM  ·  Full-Stack &amp; IA Aplicada</text>
+</svg>
